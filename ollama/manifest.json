@@ -1,0 +1,21 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Ollama Solver",
+  "version": "1.0",
+  "permissions": ["contextMenus", "scripting", "clipboardWrite"],
+  "host_permissions": ["<all_urls>",
+    "http://localhost:11434/*"
+  ],
+"commands": {
+    "run-solver": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Run Ollama Solver on current page"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
